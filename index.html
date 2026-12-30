@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogo da Memória com Emojis</title>
+  <link rel="stylesheet" href="./src/styles/reset.css" />
+  <link rel="stylesheet" href="./src/styles/main.css" />
+</head>
+
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>JOGO DA MEMÓRIA</h1>
+      <div class="stats" aria-label="Estatísticas da partida">
+        <span>Jogadas: <strong id="moves">0</strong></span>
+        <span>Tempo: <strong id="timer">00:00</strong></span>
+        <span>Recorde: <strong id="best-moves">--</strong></span>
+        <button type="button" id="btn-mute" class="icon-btn" aria-label="Alternar som" title="Som (M)">🔊</button>
+      </div>
+    </header>
+
+    <section class="board-wrap" aria-label="Tabuleiro do jogo da memória">
+      <div class="game" id="game-board"></div>
+
+      <div class="overlay hidden" id="overlay-victory">
+        <div class="card">
+          <h2>VOCÊ VENCEU!</h2>
+          <p>Jogadas: <strong id="final-moves">0</strong></p>
+          <p>Tempo: <strong id="final-time">00:00</strong></p>
+          <p>Recorde: <strong id="final-best">--</strong></p>
+          <button type="button" id="btn-play-again" class="btn-reset">JOGAR NOVAMENTE</button>
+        </div>
+      </div>
+    </section>
+
+    <button type="button" id="btn-reset" class="btn-reset">REINICIAR JOGO</button>
+  </main>
+
+  <script defer src="./src/scripts/engine.js"></script>
+</body>
+
+</html>
